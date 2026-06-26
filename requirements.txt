@@ -1,0 +1,3 @@
+# 2026 FIFA World Cup Multi-Agent Predictor (Fusion v3.0)
+# No third-party dependencies required - uses only Python standard library
+# Python 3.8+ recommended

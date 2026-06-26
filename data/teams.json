@@ -1,0 +1,75 @@
+{
+  "teams": {
+    "新西兰": {"rank": 105, "continent": "大洋洲", "form": ["负", "负"], "goals_for": 0, "goals_against": 4, "pts": 0, "wc_exp": 2, "stars": 0},
+    "比利时": {"rank": 5, "continent": "欧洲", "form": ["平", "平"], "goals_for": 2, "goals_against": 2, "pts": 2, "wc_exp": 8, "stars": 4, "tactical": ["控球渗透", "高位逼抢"]},
+    "埃及": {"rank": 36, "continent": "非洲", "form": ["胜", "平"], "goals_for": 3, "goals_against": 1, "pts": 4, "wc_exp": 4, "stars": 2, "key_player": "萨拉赫"},
+    "伊朗": {"rank": 48, "continent": "亚洲", "form": ["平", "平"], "goals_for": 1, "goals_against": 1, "pts": 2, "wc_exp": 3, "stars": 0},
+    "乌拉圭": {"rank": 11, "continent": "南美洲", "form": ["平", "平"], "goals_for": 1, "goals_against": 1, "pts": 2, "wc_exp": 9, "stars": 3},
+    "西班牙": {"rank": 3, "continent": "欧洲", "form": ["胜", "平"], "goals_for": 4, "goals_against": 0, "pts": 4, "wc_exp": 10, "stars": 4, "tactical": ["控球渗透", "边路进攻"]},
+    "佛得角": {"rank": 70, "continent": "非洲", "form": ["平", "平"], "goals_for": 1, "goals_against": 1, "pts": 2, "wc_exp": 0, "stars": 0},
+    "沙特阿拉伯": {"rank": 56, "continent": "亚洲", "form": ["负", "负"], "goals_for": 0, "goals_against": 5, "pts": 0, "wc_exp": 3, "stars": 0},
+    "挪威": {"rank": 12, "continent": "欧洲", "form": ["胜", "胜"], "goals_for": 5, "goals_against": 1, "pts": 6, "wc_exp": 3, "stars": 2, "key_player": "哈兰德/厄德高"},
+    "法国": {"rank": 2, "continent": "欧洲", "form": ["胜", "胜"], "goals_for": 6, "goals_against": 1, "pts": 6, "wc_exp": 10, "stars": 5, "key_player": "姆巴佩", "tactical": ["控球渗透", "高位逼抢"]},
+    "塞内加尔": {"rank": 15, "continent": "非洲", "form": ["负", "负"], "goals_for": 0, "goals_against": 3, "pts": 0, "wc_exp": 4, "stars": 3, "key_player": "马内"},
+    "伊拉克": {"rank": 55, "continent": "亚洲", "form": ["负", "负"], "goals_for": 0, "goals_against": 4, "pts": 0, "wc_exp": 1, "stars": 0},
+    "德国": {"rank": 16, "continent": "欧洲", "form": ["胜", "胜", "负"], "goals_for": 5, "goals_against": 3, "pts": 6, "wc_exp": 10, "stars": 4},
+    "厄瓜多尔": {"rank": 27, "continent": "南美洲", "form": ["平", "胜", "负"], "goals_for": 3, "goals_against": 3, "pts": 4, "wc_exp": 2, "stars": 1},
+    "科特迪瓦": {"rank": 38, "continent": "非洲", "form": ["负", "胜", "胜"], "goals_for": 4, "goals_against": 2, "pts": 6, "wc_exp": 1, "stars": 1},
+    "库拉索": {"rank": 84, "continent": "中北美", "form": ["平", "负", "负"], "goals_for": 1, "goals_against": 4, "pts": 1, "wc_exp": 0, "stars": 0},
+    "荷兰": {"rank": 7, "continent": "欧洲", "form": ["胜", "胜", "平"], "goals_for": 7, "goals_against": 3, "pts": 7, "wc_exp": 8, "stars": 3},
+    "日本": {"rank": 18, "continent": "亚洲", "form": ["胜", "平", "平"], "goals_for": 4, "goals_against": 3, "pts": 5, "wc_exp": 5, "stars": 1},
+    "瑞典": {"rank": 23, "continent": "欧洲", "form": ["平", "胜", "负"], "goals_for": 4, "goals_against": 4, "pts": 4, "wc_exp": 6, "stars": 1},
+    "突尼斯": {"rank": 41, "continent": "非洲", "form": ["负", "负", "负"], "goals_for": 2, "goals_against": 6, "pts": 0, "wc_exp": 3, "stars": 0},
+    "美国": {"rank": 13, "continent": "中北美", "form": ["胜", "胜", "负"], "goals_for": 6, "goals_against": 4, "pts": 6, "wc_exp": 7, "stars": 2},
+    "澳大利亚": {"rank": 24, "continent": "大洋洲", "form": ["平", "平", "平"], "goals_for": 2, "goals_against": 2, "pts": 3, "wc_exp": 4, "stars": 0},
+    "巴拉圭": {"rank": 49, "continent": "南美洲", "form": ["平", "平", "平"], "goals_for": 2, "goals_against": 2, "pts": 3, "wc_exp": 4, "stars": 0},
+    "土耳其": {"rank": 32, "continent": "欧洲", "form": ["负", "负", "胜"], "goals_for": 5, "goals_against": 5, "pts": 3, "wc_exp": 3, "stars": 1}
+  },
+  "group_standings": {
+    "D组": {
+      "teams": ["美国", "澳大利亚", "巴拉圭", "土耳其"],
+      "played": {"美国": 3, "澳大利亚": 3, "巴拉圭": 3, "土耳其": 3},
+      "won": {"美国": 2, "澳大利亚": 0, "巴拉圭": 0, "土耳其": 1},
+      "drawn": {"美国": 0, "澳大利亚": 3, "巴拉圭": 3, "土耳其": 0},
+      "lost": {"美国": 1, "澳大利亚": 0, "巴拉圭": 0, "土耳其": 2},
+      "gf": {"美国": 6, "澳大利亚": 2, "巴拉圭": 2, "土耳其": 5},
+      "ga": {"美国": 4, "澳大利亚": 2, "巴拉圭": 2, "土耳其": 7},
+      "points": {"美国": 6, "澳大利亚": 3, "巴拉圭": 3, "土耳其": 3}
+    },
+    "E组": {
+      "teams": ["德国", "科特迪瓦", "厄瓜多尔", "库拉索"],
+      "played": {"德国": 3, "科特迪瓦": 3, "厄瓜多尔": 3, "库拉索": 3},
+      "won": {"德国": 2, "科特迪瓦": 2, "厄瓜多尔": 1, "库拉索": 0},
+      "drawn": {"德国": 0, "科特迪瓦": 0, "厄瓜多尔": 1, "库拉索": 1},
+      "lost": {"德国": 1, "科特迪瓦": 1, "厄瓜多尔": 1, "库拉索": 2},
+      "gf": {"德国": 5, "科特迪瓦": 4, "厄瓜多尔": 3, "库拉索": 1},
+      "ga": {"德国": 3, "科特迪瓦": 2, "厄瓜多尔": 3, "库拉索": 5},
+      "points": {"德国": 6, "科特迪瓦": 6, "厄瓜多尔": 4, "库拉索": 1}
+    },
+    "F组": {
+      "teams": ["荷兰", "日本", "瑞典", "突尼斯"],
+      "played": {"荷兰": 3, "日本": 3, "瑞典": 3, "突尼斯": 3},
+      "won": {"荷兰": 2, "日本": 1, "瑞典": 1, "突尼斯": 0},
+      "drawn": {"荷兰": 1, "日本": 2, "瑞典": 1, "突尼斯": 0},
+      "lost": {"荷兰": 0, "日本": 0, "瑞典": 1, "突尼斯": 3},
+      "gf": {"荷兰": 7, "日本": 4, "瑞典": 4, "突尼斯": 2},
+      "ga": {"荷兰": 3, "日本": 3, "瑞典": 4, "突尼斯": 7},
+      "points": {"荷兰": 7, "日本": 5, "瑞典": 4, "突尼斯": 0}
+    }
+  },
+  "tactical_styles": {
+    "控球渗透": ["比利时", "西班牙", "法国", "德国"],
+    "高位逼抢": ["比利时", "法国", "德国"],
+    "防守反击": ["乌拉圭", "厄瓜多尔", "科特迪瓦", "塞内加尔"],
+    "低位防守": ["澳大利亚", "佛得角", "伊拉克", "伊朗"],
+    "边路进攻": ["西班牙", "荷兰", "日本"],
+    "身体对抗": ["挪威", "塞内加尔", "瑞典", "美国"]
+  },
+  "tactical_matchups": {
+    "高位逼抢_vs_低位防守": {"favored": "高位逼抢", "advantage": 0.06, "reason": "高位逼抢压制低位防守出球"},
+    "反击_vs_控球": {"favored": "反击", "advantage": 0.05, "reason": "防守反击克制控球渗透"},
+    "边路_vs_中路密集": {"favored": "边路", "advantage": 0.04, "reason": "边路拉开空间破解密集防守"},
+    "身体对抗_vs_技术流": {"favored": "身体对抗", "advantage": 0.03, "reason": "身体对抗打断技术节奏"},
+    "控球渗透_vs_松散防线": {"favored": "控球渗透", "advantage": 0.04, "reason": "控球渗透精准打击松散防线"}
+  }
+}

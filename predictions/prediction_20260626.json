@@ -1,0 +1,390 @@
+{
+  "date": "2026-06-26",
+  "generated_at": "2026-06-26T13:52:15.677524",
+  "predictions": [
+    {
+      "group": "I组",
+      "match": "挪威 vs 法国",
+      "time": "03:00 北京时间",
+      "venue": "待定",
+      "consensus_result": "away_win",
+      "consensus_score": "1-2",
+      "home_win": 28.8,
+      "draw": 27.3,
+      "away_win": 44.0,
+      "confidence": 100.0,
+      "agent_predictions": [
+        {
+          "agent": "数据分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 45.2,
+          "reasoning": "挪威力量指数(39.9) vs 法国(45.0)",
+          "home_prob": 28.3,
+          "draw_prob": 26.5,
+          "away_prob": 45.2
+        },
+        {
+          "agent": "战术分析师",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 45.2,
+          "reasoning": "挪威战术风格['身体对抗'] vs 法国战术风格['控球渗透', '高位逼抢']，无明显克制",
+          "home_prob": 28.3,
+          "draw_prob": 26.5,
+          "away_prob": 45.2
+        },
+        {
+          "agent": "状态分析师",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 46.9,
+          "reasoning": "挪威拥有核心球星哈兰德/厄德高；法国拥有核心球星姆巴佩",
+          "home_prob": 26.9,
+          "draw_prob": 26.2,
+          "away_prob": 46.9
+        },
+        {
+          "agent": "风险官",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 38.6,
+          "reasoning": "风险警告：挪威低位防守增加爆冷可能；双方实力接近，结果不确定性高",
+          "home_prob": 31.6,
+          "draw_prob": 29.8,
+          "away_prob": 38.6
+        },
+        {
+          "agent": "综合分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 100.0,
+          "reasoning": "数据分析师倾向away_win(45%)；战术分析师倾向away_win(45%)；状态分析师倾向away_win(47%)；风险官倾向away_win(39%)",
+          "home_prob": 28.8,
+          "draw_prob": 27.3,
+          "away_prob": 44.0
+        }
+      ]
+    },
+    {
+      "group": "I组",
+      "match": "塞内加尔 vs 伊拉克",
+      "time": "03:00 北京时间",
+      "venue": "待定",
+      "consensus_result": "home_win",
+      "consensus_score": "2-1",
+      "home_win": 62.4,
+      "draw": 23.5,
+      "away_win": 14.1,
+      "confidence": 100.0,
+      "agent_predictions": [
+        {
+          "agent": "数据分析师",
+          "result": "home_win",
+          "score": "2-1",
+          "confidence": 63.4,
+          "reasoning": "塞内加尔 FIFA排名(15)高于伊拉克(55)；塞内加尔净胜球(-3)优于伊拉克(-4)",
+          "home_prob": 63.4,
+          "draw_prob": 23.0,
+          "away_prob": 13.6
+        },
+        {
+          "agent": "战术分析师",
+          "result": "home_win",
+          "score": "1-1",
+          "confidence": 63.4,
+          "reasoning": "塞内加尔战术风格['防守反击', '身体对抗'] vs 伊拉克战术风格['低位防守']，无明显克制",
+          "home_prob": 63.4,
+          "draw_prob": 23.0,
+          "away_prob": 13.6
+        },
+        {
+          "agent": "状态分析师",
+          "result": "home_win",
+          "score": "1-1",
+          "confidence": 63.1,
+          "reasoning": "塞内加尔拥有核心球星马内",
+          "home_prob": 63.1,
+          "draw_prob": 23.1,
+          "away_prob": 13.9
+        },
+        {
+          "agent": "风险官",
+          "result": "home_win",
+          "score": "1-1",
+          "confidence": 59.8,
+          "reasoning": "风险警告：伊拉克低位防守增加爆冷可能",
+          "home_prob": 59.8,
+          "draw_prob": 24.8,
+          "away_prob": 15.4
+        },
+        {
+          "agent": "综合分析师",
+          "result": "home_win",
+          "score": "2-1",
+          "confidence": 100.0,
+          "reasoning": "数据分析师倾向home_win(63%)；战术分析师倾向home_win(63%)；状态分析师倾向home_win(63%)；风险官倾向home_win(60%)",
+          "home_prob": 62.4,
+          "draw_prob": 23.5,
+          "away_prob": 14.1
+        }
+      ]
+    },
+    {
+      "group": "H组",
+      "match": "乌拉圭 vs 西班牙",
+      "time": "未定 北京时间",
+      "venue": "待定",
+      "consensus_result": "away_win",
+      "consensus_score": "1-2",
+      "home_win": 27.7,
+      "draw": 27.0,
+      "away_win": 45.3,
+      "confidence": 100.0,
+      "agent_predictions": [
+        {
+          "agent": "数据分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 45.6,
+          "reasoning": "乌拉圭力量指数(38.1) vs 西班牙(43.4)",
+          "home_prob": 28.0,
+          "draw_prob": 26.4,
+          "away_prob": 45.6
+        },
+        {
+          "agent": "战术分析师",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 45.6,
+          "reasoning": "乌拉圭战术风格['防守反击'] vs 西班牙战术风格['控球渗透', '边路进攻']，无明显克制",
+          "home_prob": 28.0,
+          "draw_prob": 26.4,
+          "away_prob": 45.6
+        },
+        {
+          "agent": "状态分析师",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 51.0,
+          "reasoning": "西班牙近期状态上升趋势明显",
+          "home_prob": 23.5,
+          "draw_prob": 25.5,
+          "away_prob": 51.0
+        },
+        {
+          "agent": "风险官",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 39.0,
+          "reasoning": "风险警告：乌拉圭低位防守增加爆冷可能；双方实力接近，结果不确定性高",
+          "home_prob": 31.3,
+          "draw_prob": 29.7,
+          "away_prob": 39.0
+        },
+        {
+          "agent": "综合分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 100.0,
+          "reasoning": "数据分析师倾向away_win(46%)；战术分析师倾向away_win(46%)；状态分析师倾向away_win(51%)；风险官倾向away_win(39%)",
+          "home_prob": 27.7,
+          "draw_prob": 27.0,
+          "away_prob": 45.3
+        }
+      ]
+    },
+    {
+      "group": "H组",
+      "match": "佛得角 vs 沙特阿拉伯",
+      "time": "未定 北京时间",
+      "venue": "待定",
+      "consensus_result": "away_win",
+      "consensus_score": "1-2",
+      "home_win": 33.0,
+      "draw": 28.1,
+      "away_win": 38.9,
+      "confidence": 100.0,
+      "agent_predictions": [
+        {
+          "agent": "数据分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 41.4,
+          "reasoning": "佛得角进攻火力更强(1球 vs 0球)；佛得角净胜球(+0)优于沙特阿拉伯(-5)",
+          "home_prob": 31.5,
+          "draw_prob": 27.1,
+          "away_prob": 41.4
+        },
+        {
+          "agent": "战术分析师",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 41.4,
+          "reasoning": "佛得角战术风格['低位防守'] vs 沙特阿拉伯战术风格[]，无明显克制",
+          "home_prob": 31.5,
+          "draw_prob": 27.1,
+          "away_prob": 41.4
+        },
+        {
+          "agent": "状态分析师",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 38.1,
+          "reasoning": "佛得角近期状态上升趋势明显",
+          "home_prob": 34.3,
+          "draw_prob": 27.7,
+          "away_prob": 38.1
+        },
+        {
+          "agent": "风险官",
+          "result": "away_win",
+          "score": "1-1",
+          "confidence": 34.8,
+          "reasoning": "风险警告：佛得角低位防守增加爆冷可能；双方实力接近，结果不确定性高",
+          "home_prob": 34.8,
+          "draw_prob": 30.4,
+          "away_prob": 34.8
+        },
+        {
+          "agent": "综合分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 100.0,
+          "reasoning": "数据分析师倾向away_win(41%)；战术分析师倾向away_win(41%)；状态分析师倾向away_win(38%)；风险官倾向away_win(35%)",
+          "home_prob": 33.0,
+          "draw_prob": 28.1,
+          "away_prob": 38.9
+        }
+      ]
+    },
+    {
+      "group": "G组",
+      "match": "新西兰 vs 比利时",
+      "time": "11:00 北京时间",
+      "venue": "待定",
+      "consensus_result": "away_win",
+      "consensus_score": "1-2",
+      "home_win": 3.3,
+      "draw": 18.4,
+      "away_win": 78.2,
+      "confidence": 100.0,
+      "agent_predictions": [
+        {
+          "agent": "数据分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 79.0,
+          "reasoning": "新西兰力量指数(5) vs 比利时(40.4)",
+          "home_prob": 3.0,
+          "draw_prob": 18.0,
+          "away_prob": 79.0
+        },
+        {
+          "agent": "战术分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 79.0,
+          "reasoning": "新西兰战术风格[] vs 比利时战术风格['控球渗透', '高位逼抢']，无明显克制",
+          "home_prob": 3.0,
+          "draw_prob": 18.0,
+          "away_prob": 79.0
+        },
+        {
+          "agent": "状态分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 79.5,
+          "reasoning": "比利时近期状态上升趋势明显",
+          "home_prob": 2.5,
+          "draw_prob": 18.0,
+          "away_prob": 79.5
+        },
+        {
+          "agent": "风险官",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 75.4,
+          "reasoning": "风险警告：新西兰低位防守增加爆冷可能",
+          "home_prob": 4.8,
+          "draw_prob": 19.8,
+          "away_prob": 75.4
+        },
+        {
+          "agent": "综合分析师",
+          "result": "away_win",
+          "score": "1-2",
+          "confidence": 100.0,
+          "reasoning": "数据分析师倾向away_win(79%)；战术分析师倾向away_win(79%)；状态分析师倾向away_win(80%)；风险官倾向away_win(75%)",
+          "home_prob": 3.3,
+          "draw_prob": 18.4,
+          "away_prob": 78.2
+        }
+      ]
+    },
+    {
+      "group": "G组",
+      "match": "埃及 vs 伊朗",
+      "time": "11:00 北京时间",
+      "venue": "待定",
+      "consensus_result": "home_win",
+      "consensus_score": "2-1",
+      "home_win": 47.2,
+      "draw": 26.7,
+      "away_win": 26.2,
+      "confidence": 100.0,
+      "agent_predictions": [
+        {
+          "agent": "数据分析师",
+          "result": "home_win",
+          "score": "2-1",
+          "confidence": 47.5,
+          "reasoning": "埃及 FIFA排名(36)高于伊朗(48)；埃及进攻火力更强(3球 vs 1球)；埃及净胜球(+2)优于伊朗(+0)",
+          "home_prob": 47.5,
+          "draw_prob": 26.1,
+          "away_prob": 26.4
+        },
+        {
+          "agent": "战术分析师",
+          "result": "home_win",
+          "score": "1-1",
+          "confidence": 47.5,
+          "reasoning": "埃及战术风格[] vs 伊朗战术风格['低位防守']，无明显克制",
+          "home_prob": 47.5,
+          "draw_prob": 26.1,
+          "away_prob": 26.4
+        },
+        {
+          "agent": "状态分析师",
+          "result": "home_win",
+          "score": "1-1",
+          "confidence": 52.8,
+          "reasoning": "埃及近期状态上升趋势明显；埃及拥有核心球星萨拉赫",
+          "home_prob": 52.8,
+          "draw_prob": 25.2,
+          "away_prob": 22.1
+        },
+        {
+          "agent": "风险官",
+          "result": "home_win",
+          "score": "1-1",
+          "confidence": 41.0,
+          "reasoning": "风险警告：伊朗低位防守增加爆冷可能；双方实力接近，结果不确定性高",
+          "home_prob": 41.0,
+          "draw_prob": 29.4,
+          "away_prob": 29.7
+        },
+        {
+          "agent": "综合分析师",
+          "result": "home_win",
+          "score": "2-1",
+          "confidence": 100.0,
+          "reasoning": "数据分析师倾向home_win(48%)；战术分析师倾向home_win(48%)；状态分析师倾向home_win(53%)；风险官倾向home_win(41%)",
+          "home_prob": 47.2,
+          "draw_prob": 26.7,
+          "away_prob": 26.2
+        }
+      ]
+    }
+  ]
+}
