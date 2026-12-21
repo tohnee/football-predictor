@@ -79,7 +79,7 @@ python3 scripts/worldcup_predictor.py
 
 ## License
 
-MIT License
+[MITNC-1.0](LICENSE)（仅适用于仓库原创内容；第三方数据遵循其自身条款）
 
 ## 免责声明
 
